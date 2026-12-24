@@ -1,0 +1,1 @@
+- **`sqlite` is SQLite 3.55.0 built from source with nixpkgs' options: `sqlite3.exe`, and the library as `libsqlite3-0.dll` and a static one.**

@@ -1,0 +1,1 @@
+- **`openssl` is OpenSSL 3.5.10 built from source: `openssl.exe`, and libcrypto and libssl as DLLs and static libraries.** It trusts no certificates of its own, so a program names them, by `SSL_CERT_FILE` or itself.

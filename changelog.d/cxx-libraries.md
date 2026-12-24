@@ -1,0 +1,1 @@
+- **`fmt`, `gtest`, `lodepng`, `microsoft-gsl` and `soxr` are C and C++ libraries built from source with CMake.** The check phases of `fmt`, `lodepng` and `soxr` run the projects' tests. `lodepng` has a CMake package of the set's own, with the names vcpkg gives it.

@@ -1,0 +1,1 @@
+- **`dunelegacy` is Dune Legacy, an engine for the game Dune II, from the branch `modernize` of henricj's fork, built with SDL3.** To play, it needs the PAK files of Dune II itself, which are not free and not in the set, in `%APPDATA%\dunelegacy\data`. Its check phase runs the project's tests, which play games without a screen.

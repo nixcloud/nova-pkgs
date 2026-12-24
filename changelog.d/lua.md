@@ -1,0 +1,1 @@
+- **`lua` is Lua 5.5.1 built from source: `lua.exe`, `luac.exe`, and the library as `lua55.dll` and a static one, with a `lua.pc`.** Its check phase runs the project's own test suite.

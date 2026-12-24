@@ -1,0 +1,1 @@
+- **`xz` is XZ Utils 5.8.5 built from source: `xz.exe`, and liblzma as a DLL and a static library.** Its check phase runs the project's tests. `xzgrep` and the other shell scripts are left out, since they name `/bin/sh`.

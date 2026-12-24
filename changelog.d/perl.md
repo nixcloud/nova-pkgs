@@ -1,0 +1,1 @@
+- **`perl` is Perl 5.44.0 built from source with its own makefile for Windows, without `cmd.exe`.** `cmd-sh`, a small shell in the set, runs the part of its language that makefile uses, and a package that runs Perl can name it in `PERL5SHELL`.

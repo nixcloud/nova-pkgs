@@ -1,0 +1,1 @@
+- **`sdl3`, `sdl3-mixer` and `sdl3-ttf` are SDL 3.4.22, SDL_mixer 3.2.6 and SDL_ttf 3.2.2 built from source with CMake, as DLLs.** The mixer reads WAVE, AIFF, VOC, AU, MP3, FLAC, Ogg Vorbis and MIDI with the code in its own source. It has no Opus, WavPack or module formats, and SDL_ttf no HarfBuzz or color emoji, whose libraries are not in the set.

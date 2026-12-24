@@ -28,7 +28,11 @@ let
 
   # builtin:unpack names its archives in srcs and what it leaves out in omit;
   # a stdenv build names its archive in src and what its unpack phase removes
-  # in unusedPrebuilt.
+  # in unusedPrebuilt.  nuStdenv gives a build its attributes structured, so
+  # that unusedPrebuilt is a list.
+  envOf = drv: if (drv.structuredAttrs or null) != null then drv.structuredAttrs else drv.env;
+  wordsOf = value: if builtins.isList value then value else g.words value;
+
   keysOf =
     drv:
     if drv.builder == "builtin:unpack" then
@@ -49,9 +53,10 @@ let
     drv:
     let
       keys = keysOf drv;
-      removed = if drv.env ? ${keys.removed} then g.words drv.env.${keys.removed} else null;
+      env = envOf drv;
+      removed = if env ? ${keys.removed} then wordsOf env.${keys.removed} else null;
     in
-    if drv.env ? ${keys.sources} then
+    if env ? ${keys.sources} then
       map
         (archive: {
           inherit archive removed;
@@ -59,7 +64,7 @@ let
         })
         (
           builtins.concatMap (path: if fetched ? ${path} then [ fetched.${path} ] else [ ]) (
-            g.words drv.env.${keys.sources}
+            wordsOf env.${keys.sources}
           )
         )
     else

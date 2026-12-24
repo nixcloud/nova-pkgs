@@ -1,0 +1,1 @@
+- **`freetype` is FreeType 2.15.0 built from source with CMake, as `libfreetype.dll`, with zlib, libpng and brotli.** It has no HarfBuzz, which is not in the set.
